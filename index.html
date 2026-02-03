@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Simple Site</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome — Simple HTML Page</h1>
+    <p>This is a tiny project served locally.</p>
+  </header>
+  <main>
+    <p>Current time: <span id="time"></span></p>
+    <button id="refresh">Refresh time</button>
+  </main>
+  <script>
+    function updateTime(){
+      document.getElementById('time').textContent = new Date().toString();
+    }
+    document.getElementById('refresh').addEventListener('click', updateTime);
+    updateTime();
+  </script>
+</body>
+</html>
